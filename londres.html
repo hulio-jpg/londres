@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Ej10. Página completa LONDRES</title>
+  <style>
+html {
+  background-color: white;
+}
+body {
+  background-color: #52b2aa;
+  font-family: "DejaVu Sans", Verdana, sans-serif;
+  font-size: 13px;
+  margin: 0 40px;
+  padding: 1px 0 60px 0;
+  min-height: 100vh;
+}
+h1 {
+  text-align: center;
+  color: #0b5a50;
+  font-size: 30px;
+  margin: 10px 0;
+}
+.intro {
+  margin: 0 90px;
+}
+nav {
+  text-align: center;
+  font-weight: bold;
+  margin: 20px 0;
+}
+nav a {
+  color: #0b5a50;
+}
+nav a:hover {
+  color: #e65100;
+}
+section {
+  width: 610px;
+  margin: 25px auto;
+  padding: 20px 22px;
+  background-color: white;
+  border: 12px solid #e65100;
+  overflow: hidden;
+  text-align: justify;
+}
+section h2 {
+  margin-top: 0;
+}
+section img {
+  width: 170px;
+  padding: 10px;
+}
+.izquierda img {
+  float: left;
+  margin-right: 12px;
+  background-color: #ffab33;
+  border: 12px solid #e65100;
+}
+.derecha {
+  border-color: #ffab33;
+}
+.derecha img {
+  float: right;
+  margin-left: 12px;
+  background-color: #e65100;
+  border: 12px solid #ffab33;
+}
+footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: white;
+  border-top: 2px solid black;
+  text-align: center;
+  font-size: 8px;
+}
+footer p {
+  margin: 4px;
+}
+  </style>
+</head>
+
+<body>
+  <h1>Cuatro museos de Londres</h1>
+
+  <p class="intro">Una de las grandes atracciones de Londres son sus innumerables museos. Los más importante museos fueron creados para la educación y el entretenimiento del pueblo y por ese motivo siguen siendo gratuitos.</p>
+
+  <nav>
+    <a href="#british">The British Museum</a> -
+    <a href="#tate">Tate Britain</a> -
+    <a href="#national">The National Gallery</a> -
+    <a href="#natural">Natural History Museum</a>
+  </nav>
+
+  <section id="british" class="izquierda">
+    <img src="british-museum.jpg" alt="The British Museum">
+    <h2>The British Museum</h2>
+    <p>El Museo Británico se fundó en 1735 y alberga antigüedades procedentes de Egipto, Roma, Grecia, Oriente Próximo y Asia. El edificio se empezó a construir en 1824, fue diseñado por Robert Smirke y hasta 1997 también era la sede de la Biblioteca Británica. Seguramente sólo haya dos museos en el mundo comparables en la variedad y riqueza de sus colecciones: el Louvre de París y el Metropolitan de Nueva York.</p>
+  </section>
+
+  <section id="tate" class="derecha">
+    <img src="tate-britain.jpg" alt="Tate Britain">
+    <h2>Tate Britain</h2>
+    <p>En 1897 se abrió al público, al sur de Westminster, la Galería Nacional de Arte Británico, gracias al dinero aportado por Henry Tate, magnate del azúcar y coleccionista. En 1932 el museo pasó a llamarse Tate Gallery. En 2000 el museo inaguró la Tate Modern, una nueva sede situada frente a la Catedral de San Pablo. La Tate Gallery pasó a llamarse Tate Britain y alberga importantes colecciones como las dedicadas a William Turner o a Henry Moore.</p>
+  </section>
+
+  <section id="national" class="izquierda">
+    <img src="trafalgar-square.jpg" alt="Trafalgar Square y The National Gallery">
+    <h2>The National Gallery</h2>
+    <p>La National Gallery alberga la más importante colección inglesa de pintura de los siglos XV al XIX. Fue creada en 1824 a partir de donaciones y compras a coleccionistas particulares y desde 1838 tiene su sede en Trafalgar Square. Esta plaza está dedicada a una de las victorias más importantes de la Armada inglesa, la batalla de Trafalgar de 1805, frente a las flotas francesa y española. En el centro de la plaza se encuentra la columna de Nelson, que dirigió la flota inglesa en esa batalla y falleció en ella.</p>
+  </section>
+
+  <section id="natural" class="derecha">
+    <img src="natural-history.jpg" alt="Natural History Museum">
+    <h2>Natural History Museum</h2>
+    <p>En el siglo XVII el Museo Británico albergaba colecciones de animales y plantas, pero en desastrosas condiciones. Para resolver la situación, en 1881 se abrió la sede actual del Museo de Historia Natural, un magnífico edificio de ladrillo de terracota, característico de la época victoriana. En sus inmediaciones se encuentran también el museo de la Ciencia, el museo de Arte y Diseño, varias reales academias de arte y ciencia y la famosa sala de conciertos Royal Albert Hall.</p>
+  </section>
+
+  <footer>
+    <p>Esta página forma parte del curso <a href="https://www.mclibre.org/consultar/htmlcss/"><em>Páginas web HTML y hojas de estilo CSS</em></a> por Bartolomé Sintes Marco</p>
+  </footer>
+</body>
+</html>
